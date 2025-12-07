@@ -1,0 +1,7 @@
+{
+  "/api/attendance/route": "app/api/attendance/route.js",
+  "/api/classes/route": "app/api/classes/route.js",
+  "/api/students/route": "app/api/students/route.js",
+  "/attendance/page": "app/attendance/page.js",
+  "/page": "app/page.js"
+}

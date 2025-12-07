@@ -1,0 +1,82 @@
+[00:00:09.027] Server  LOG      ✓ Ready in 6s
+[00:00:30.655] Server  LOG      ○ Compiling /attendance ...
+[00:01:51.939] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:53.497] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:01:53.497] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/attendance","route":"/attendance"}
+[00:01:53.497] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/attendance color: rgb(120, 120, 120) color: inherit {"dp":"/attendance","o":"http://localhost:3000/attendance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765113639812}
+[00:06:05.774] Server  LOG      ✓ Compiled in 810ms
+[00:09:11.692] Server  LOG      ✓ Compiled in 950ms
+[00:09:12.065] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:09:12.065] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:11:47.769] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:11:47.769] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:11:59.320] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:11:59.320] Browser LOG     Attendance Entries: [{"status":"Present","studentId":2,"studentName":"test"}]
+[00:12:27.307] Server  LOG      ✓ Compiled in 497ms
+[00:12:27.398] Browser LOG     Attendance Entries: Mathematics 101
+[00:12:27.398] Browser LOG     Attendance Entries: Mathematics 101
+[00:13:24.400] Server  LOG      ✓ Compiled in 529ms
+[00:13:24.523] Browser LOG     Attendance Entries: undefined
+[00:13:24.523] Browser LOG     Attendance Entries: undefined
+[00:13:28.076] Browser LOG     Attendance Entries: undefined
+[00:13:28.077] Browser LOG     Attendance Entries: undefined
+[00:13:36.974] Server  LOG     Attendance Entries: undefined
+[00:13:38.381] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:39.044] Browser LOG     Attendance Entries: undefined
+[00:13:39.044] Browser LOG     Attendance Entries: undefined
+[00:13:39.690] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:13:39.690] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/attendance","route":"/attendance"}
+[00:13:39.690] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/attendance color: rgb(120, 120, 120) color: inherit {"dp":"/attendance","o":"http://localhost:3000/attendance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765114346017}
+[00:13:42.008] Browser LOG     Attendance Entries: undefined
+[00:13:42.008] Browser LOG     Attendance Entries: undefined
+[00:13:42.992] Browser LOG     Attendance Entries: undefined
+[00:13:42.992] Browser LOG     Attendance Entries: undefined
+[00:13:52.490] Browser LOG     Attendance Entries: undefined
+[00:13:52.490] Browser LOG     Attendance Entries: undefined
+[00:14:12.020] Server  LOG      ✓ Compiled in 489ms
+[00:14:12.103] Browser LOG     Attendance Entries: [{"description":"Introduction to Algebra and Geometry","id":1,"name":"Mathematics 101","students":[{"classId":1,"email":"f.fasasi@gmail.com","id":2,"name":"test","status":"Active"}],"teacher":"Dr. Sarah Johnson"}]
+[00:14:12.103] Browser LOG     Attendance Entries: [{"description":"Introduction to Algebra and Geometry","id":1,"name":"Mathematics 101","students":[{"classId":1,"email":"f.fasasi@gmail.com","id":2,"name":"test","status":"Active"}],"teacher":"Dr. Sarah Johnson"}]
+[00:16:04.804] Server  LOG      ✓ Compiled in 431ms
+[00:16:04.891] Browser LOG     Attendance Entries: 1
+[00:16:04.891] Browser LOG     Attendance Entries: 1
+[00:16:09.622] Server  LOG     Attendance Entries: ""
+[00:16:11.217] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:11.803] Browser LOG     Attendance Entries: 
+[00:16:11.803] Browser LOG     Attendance Entries: 
+[00:16:12.075] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:12.075] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/attendance","route":"/attendance"}
+[00:16:12.075] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/attendance color: rgb(120, 120, 120) color: inherit {"dp":"/attendance","o":"http://localhost:3000/attendance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765114498469}
+[00:16:13.843] Browser LOG     Attendance Entries: 
+[00:16:13.843] Browser LOG     Attendance Entries: 
+[00:16:14.705] Browser LOG     Attendance Entries: 
+[00:16:14.705] Browser LOG     Attendance Entries: 
+[00:16:15.348] Browser LOG     Attendance Entries: 1
+[00:16:15.348] Browser LOG     Attendance Entries: 1
+[00:16:25.655] Browser LOG     Attendance Entries: 1
+[00:16:25.655] Browser LOG     Attendance Entries: 1
+[00:16:26.742] Browser LOG     Attendance Entries: 1
+[00:16:26.743] Browser LOG     Attendance Entries: 1
+[00:17:00.908] Browser LOG     Attendance Entries: 1
+[00:17:00.908] Browser LOG     Attendance Entries: 1
+[00:17:02.476] Browser LOG     Attendance Entries: 1
+[00:17:02.476] Browser LOG     Attendance Entries: 1
+[00:17:09.356] Browser LOG     Attendance Entries: 1
+[00:17:09.356] Browser LOG     Attendance Entries: 1
+[00:17:21.930] Browser LOG     Attendance Entries: 1
+[00:17:21.931] Browser LOG     Attendance Entries: 1
+[00:17:51.073] Server  LOG      ✓ Compiled in 955ms
+[00:21:38.430] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:39.563] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:39.563] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/attendance","route":"/attendance"}
+[00:21:39.563] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/attendance color: rgb(120, 120, 120) color: inherit {"dp":"/attendance","o":"http://localhost:3000/attendance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765114825875}
+[00:24:09.077] Server  LOG      ✓ Compiled in 507ms
+[00:24:35.575] Server  LOG      ✓ Compiled in 444ms
+[00:25:18.530] Server  LOG      ✓ Compiled in 620ms
+[00:25:51.119] Server  LOG      ✓ Compiled in 586ms
+[00:26:14.520] Server  LOG      ✓ Compiled in 504ms
+[00:27:01.342] Server  LOG      ✓ Compiled in 381ms
+[00:27:28.493] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:30.408] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:27:30.408] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/attendance","route":"/attendance"}
+[00:27:30.408] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/attendance color: rgb(120, 120, 120) color: inherit {"dp":"/attendance","o":"http://localhost:3000/attendance","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765115176405}
+[00:28:07.565] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765115213969}
