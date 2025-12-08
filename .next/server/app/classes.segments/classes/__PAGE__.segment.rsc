@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[47257,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/247eb132b7f7b574.js"],"ClientPageRoot"]
+3:I[12328,["/_next/static/chunks/a9e2eacd51d15a58.js","/_next/static/chunks/e329e2b014143f8b.js","/_next/static/chunks/c61b4c4eb4d117f4.js","/_next/static/chunks/9d9f88c3e4d04c62.js","/_next/static/chunks/ef21c34385ec9070.js"],"default"]
+6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"buildId":"FvQwikLqHvznxYxHn2BCc","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/9d9f88c3e4d04c62.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/ef21c34385ec9070.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/teams-integration/layout,_N_T_/teams-integration/page,_N_T_/teams-integration"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/teams-integration/__PAGE__",
+    "/teams-integration",
+    "/_index",
+    "/_head"
+  ]
+}

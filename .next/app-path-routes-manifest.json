@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/ai-summary/page": "/ai-summary",
+  "/api/attendance/route": "/api/attendance",
+  "/api/classes/[id]/route": "/api/classes/[id]",
+  "/api/classes/route": "/api/classes",
+  "/api/students/[id]/route": "/api/students/[id]",
+  "/api/students/route": "/api/students",
+  "/api/teams/send-message/route": "/api/teams/send-message",
+  "/attendance/page": "/attendance",
+  "/classes/page": "/classes",
+  "/page": "/",
+  "/students/page": "/students",
+  "/teams-integration/page": "/teams-integration"
+}
