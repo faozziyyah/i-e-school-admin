@@ -11,12 +11,14 @@ import { Alert, AlertDescription } from "@/components/ui/alert"
 import { useToast } from "@/hooks/use-toast"
 
 export default function TeamsIntegrationPage() {
+  
   const [webhookUrl, setWebhookUrl] = useState("")
   const [message, setMessage] = useState("")
   const [isSending, setIsSending] = useState(false)
   const { toast } = useToast()
 
   const handleSendMessage = async () => {
+
     if (!webhookUrl || !message) {
       toast({
         title: "Error",
@@ -26,20 +28,43 @@ export default function TeamsIntegrationPage() {
       return
     }
 
-    setIsSending(true)
+    try {
+      
+      setIsSending(true)
 
-    // Simulate sending message
-    await new Promise((resolve) => setTimeout(resolve, 1000))
+      const response = await fetch("/api/teams/send-message", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          webhookUrl,
+          message,
+        }),
+      })
 
-    setIsSending(false)
+      const data = await response.json()
 
-    toast({
-      title: "Message Simulated",
-      description: "This would send the message to Microsoft Teams via backend.",
-    })
+      if (!response.ok) {
+        throw new Error(data.error || "Failed to send message")
+      }
 
-    // Clear form
-    setMessage("")
+      toast({
+        title: "Success",
+        description: "Message sent to Microsoft Teams successfully!",
+      })
+
+      setMessage("")
+    } catch (err) {
+      toast({
+        title: "Error",
+        description:
+          err instanceof Error ? err.message : "An unexpected error occurred",
+        variant: "destructive",
+      })
+    } finally {
+      setIsSending(false)
+    }
   }
 
   return (

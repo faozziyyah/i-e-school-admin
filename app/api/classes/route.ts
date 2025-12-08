@@ -4,7 +4,11 @@ import { prisma } from "@/lib/db";
 export async function GET() {
   try {
     const classes = await prisma.class.findMany({
-      include: { students: true },
+      include: {
+        _count: {
+          select: { students: true },
+        },
+      },
     });
     return NextResponse.json(classes);
   } catch (error) {

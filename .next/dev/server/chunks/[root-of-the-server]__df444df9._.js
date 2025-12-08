@@ -388,7 +388,11 @@ async function GET() {
     try {
         const classes = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$db$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["prisma"].class.findMany({
             include: {
-                students: true
+                _count: {
+                    select: {
+                        students: true
+                    }
+                }
             }
         });
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json(classes);

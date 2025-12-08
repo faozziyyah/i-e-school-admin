@@ -82,12 +82,30 @@ export default function ClassesPage() {
     
   };
 
-  const handleDeleteClass = (id: string) => {
-    setClasses(classes.filter((c) => c.id !== id))
+  const handleDeleteClass = async (id: number) => {
+
+    try {
+    const res = await fetch(`/api/classes/${id}`, { method: "DELETE" });
+
+    if (!res.ok) {
+      throw new Error("Failed to delete class");
+    }
+
+    setClasses((prev) => prev.filter((c) => Number(c.id) !== Number(id)));
+
     toast({
       title: "Success",
       description: "Class deleted successfully",
-    })
+    });
+
+  } catch (error) {
+    toast({
+      title: "Error",
+      description: "Unable to delete class",
+      variant: "destructive",
+    });
+  }
+  
   }
 
   return (
@@ -150,11 +168,14 @@ export default function ClassesPage() {
       </div>
 
       <Card>
+        
         <CardHeader>
           <CardTitle>All Classes</CardTitle>
           <CardDescription>A list of all classes with their details</CardDescription>
         </CardHeader>
+
         <CardContent>
+
           <Table>
             <TableHeader>
               <TableRow>
@@ -165,19 +186,20 @@ export default function ClassesPage() {
                 <TableHead className="text-right">Actions</TableHead>
               </TableRow>
             </TableHeader>
+
             <TableBody>
               {classes.map((classItem) => (
                 <TableRow key={classItem.id}>
                   <TableCell className="font-medium">{classItem.name}</TableCell>
                   <TableCell>{classItem.teacher}</TableCell>
-                  <TableCell>{classItem.numberOfStudents}</TableCell>
+                  <TableCell>{classItem._count?.students || 0}</TableCell>
                   <TableCell className="max-w-xs truncate">{classItem.description}</TableCell>
                   <TableCell className="text-right">
                     <div className="flex justify-end gap-2">
                       <Button variant="ghost" size="icon">
                         <Edit className="h-4 w-4" />
                       </Button>
-                      <Button variant="ghost" size="icon" onClick={() => handleDeleteClass(classItem.id)}>
+                      <Button variant="ghost" size="icon" onClick={() => handleDeleteClass(Number(classItem.id))}>
                         <Trash2 className="h-4 w-4 text-destructive" />
                       </Button>
                     </div>
@@ -185,9 +207,11 @@ export default function ClassesPage() {
                 </TableRow>
               ))}
             </TableBody>
+            
           </Table>
         </CardContent>
       </Card>
+
     </div>
   )
 }

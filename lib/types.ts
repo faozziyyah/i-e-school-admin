@@ -4,6 +4,9 @@ export interface Class {
   teacher: string
   numberOfStudents: number
   description?: string
+  _count?: {
+    students: number
+  }
 }
 
 export interface Student {

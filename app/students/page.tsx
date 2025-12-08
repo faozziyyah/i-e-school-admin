@@ -90,12 +90,30 @@ export default function StudentsPage() {
 
   }
 
-  const handleDeleteStudent = (id: string) => {
-    setStudents(students.filter((s) => s.id !== id))
+  const handleDeleteStudent = async (id: number) => {
+
+    try {
+    const res = await fetch(`/api/students/${id}`, { method: "DELETE" });
+
+    if (!res.ok) {
+      throw new Error("Failed to delete student");
+    }
+
+    setStudents((prev) => prev.filter((c) => Number(c.id) !== Number(id)));
+
     toast({
       title: "Success",
       description: "Student deleted successfully",
-    })
+    });
+
+  } catch (error) {
+    toast({
+      title: "Error",
+      description: "Unable to delete Student",
+      variant: "destructive",
+    });
+  }
+  
   }
 
   return (
@@ -211,7 +229,7 @@ export default function StudentsPage() {
                       <Button variant="ghost" size="icon">
                         <Edit className="h-4 w-4" />
                       </Button>
-                      <Button variant="ghost" size="icon" onClick={() => handleDeleteStudent(student.id)}>
+                      <Button variant="ghost" size="icon" onClick={() => handleDeleteStudent(Number(student.id))}>
                         <Trash2 className="h-4 w-4 text-destructive" />
                       </Button>
                     </div>

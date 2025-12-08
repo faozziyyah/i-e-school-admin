@@ -1,0 +1,3 @@
+{
+  "/api/teams/send-message/route": "app/api/teams/send-message/route.js"
+}
