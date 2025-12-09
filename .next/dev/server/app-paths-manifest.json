@@ -1,5 +1,4 @@
 {
   "/api/classes/route": "app/api/classes/route.js",
-  "/classes/page": "app/classes/page.js",
-  "/teams-integration/page": "app/teams-integration/page.js"
+  "/classes/page": "app/classes/page.js"
 }

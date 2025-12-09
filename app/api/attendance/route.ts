@@ -1,3 +1,66 @@
+/**
+ * @openapi
+ * /api/attendance:
+ *   get:
+ *     summary: Get all attendance records
+ *     tags:
+ *       - Attendance
+ *     responses:
+ *       200:
+ *         description: List of attendance records
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: number
+ *                   studentId:
+ *                     type: number
+ *                   date:
+ *                     type: string
+ *                     format: date
+ *                   status:
+ *                     type: string
+ *                     enum: [present, absent]
+ *       500:
+ *         description: Failed to fetch attendance
+ *
+ *   post:
+ *     summary: Record student attendance
+ *     tags:
+ *       - Attendance
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             required:
+ *               - studentId
+ *               - date
+ *               - status
+ *             properties:
+ *               studentId:
+ *                 type: number
+ *               date:
+ *                 type: string
+ *                 format: date
+ *               status:
+ *                 type: string
+ *                 enum: [present, absent]
+ *     responses:
+ *       201:
+ *         description: Attendance recorded successfully
+ *       400:
+ *         description: Missing or invalid fields
+ *       500:
+ *         description: Failed to record attendance
+ */
+
+
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 

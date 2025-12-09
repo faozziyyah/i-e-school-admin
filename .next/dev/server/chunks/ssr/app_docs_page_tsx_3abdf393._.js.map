@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/USER/Desktop/projects/i-e-school-admin-panel/app/docs/page.tsx"],"sourcesContent":["\"use client\";\r\nimport SwaggerUI from \"swagger-ui-react\";\r\nimport \"swagger-ui-react/swagger-ui.css\";\r\n\r\nexport default function DocsPage() {\r\n  return (\r\n    <div style={{ padding: 20 }}>\r\n      <SwaggerUI url=\"/api/docs\" />\r\n    </div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;AACA;AADA;;;;AAIe,SAAS;IACtB,qBACE,8OAAC;QAAI,OAAO;YAAE,SAAS;QAAG;kBACxB,cAAA,8OAAC,2JAAS;YAAC,KAAI;;;;;;;;;;;AAGrB"}}]
+}

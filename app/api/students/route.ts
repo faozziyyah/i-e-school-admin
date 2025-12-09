@@ -1,3 +1,62 @@
+/**
+ * @openapi
+ * /api/students:
+ *   get:
+ *     summary: Get all students
+ *     tags:
+ *       - Students
+ *     responses:
+ *       200:
+ *         description: List of all students
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: number
+ *                   name:
+ *                     type: string
+ *                   email:
+ *                     type: string
+ *                   classId:
+ *                     type: number
+ *       500:
+ *         description: Failed to fetch students
+ *
+ *   post:
+ *     summary: Create a new student
+ *     tags:
+ *       - Students
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             required:
+ *               - name
+ *               - email
+ *               - classId
+ *             properties:
+ *               name:
+ *                 type: string
+ *               email:
+ *                 type: string
+ *               classId:
+ *                 type: number
+ *     responses:
+ *       201:
+ *         description: Student created successfully
+ *       400:
+ *         description: Missing required fields
+ *       500:
+ *         description: Failed to create student
+ */
+
+
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 
@@ -42,7 +101,6 @@ export async function POST(request: Request) {
       },
     });
 
-    //return NextResponse.json(newStudent, { status: 201 });
     return NextResponse.json(
       {
         id: newStudent.id,

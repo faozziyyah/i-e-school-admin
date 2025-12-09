@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 88, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/USER/Desktop/projects/i-e-school-admin-panel/lib/swagger.ts"],"sourcesContent":["import swaggerJsdoc from \"swagger-jsdoc\";\r\n\r\nconst options = {\r\n  definition: {\r\n    openapi: \"3.0.0\",\r\n    info: {\r\n      title: \"i -eSchool Admin API\",\r\n      version: \"1.0.0\",\r\n      description: \"API documentation for the admin panel\",\r\n    },\r\n  },\r\n  apis: [\"./app/api/**/*.ts\"], \r\n};\r\n\r\nexport const swaggerSpec = swaggerJsdoc(options);\r\n"],"names":[],"mappings":";;;;AAAA;;AAEA,MAAM,UAAU;IACd,YAAY;QACV,SAAS;QACT,MAAM;YACJ,OAAO;YACP,SAAS;YACT,aAAa;QACf;IACF;IACA,MAAM;QAAC;KAAoB;AAC7B;AAEO,MAAM,cAAc,IAAA,sJAAY,EAAC"}},
+    {"offset": {"line": 112, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/USER/Desktop/projects/i-e-school-admin-panel/app/api/docs/route.ts"],"sourcesContent":["import { swaggerSpec } from \"@/lib/swagger\";\r\n\r\nexport async function GET() {\r\n  return Response.json(swaggerSpec);\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;;AAEO,eAAe;IACpB,OAAO,SAAS,IAAI,CAAC,+HAAW;AAClC"}}]
+}

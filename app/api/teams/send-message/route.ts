@@ -1,3 +1,36 @@
+/**
+ * @openapi
+ * /api/teams/send-message:
+ *   post:
+ *     summary: Send a message to Microsoft Teams
+ *     tags:
+ *       - Teams
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             required:
+ *               - webhookUrl
+ *               - message
+ *             properties:
+ *               webhookUrl:
+ *                 type: string
+ *                 description: Microsoft Teams webhook URL
+ *               message:
+ *                 type: string
+ *                 description: Message to send
+ *     responses:
+ *       200:
+ *         description: Message sent successfully
+ *       400:
+ *         description: Invalid webhook URL or message
+ *       500:
+ *         description: Failed to send message
+ */
+
+
 import { NextResponse } from "next/server"
 
 export async function POST(request: Request) {

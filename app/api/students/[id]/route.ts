@@ -1,3 +1,34 @@
+/**
+ * @openapi
+ * /api/students/{id}:
+ *   delete:
+ *     summary: Delete a student and all their attendance records
+ *     tags:
+ *       - Students
+ *     parameters:
+ *       - name: id
+ *         in: path
+ *         required: true
+ *         schema:
+ *           type: integer
+ *           example: 1
+ *     responses:
+ *       200:
+ *         description: Student deleted successfully
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 success:
+ *                   type: boolean
+ *       400:
+ *         description: Invalid student ID
+ *       500:
+ *         description: Failed to delete student
+ */
+
+
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 

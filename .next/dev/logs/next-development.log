@@ -1,10 +1,7 @@
-[00:00:09.988] Server  LOG      ✓ Ready in 7s
-[00:00:28.380] Server  LOG      ○ Compiling /teams-integration ...
-[00:00:51.197] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:53.885] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:53.885] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/teams-integration","route":"/teams-integration"}
-[00:00:53.886] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/teams-integration color: rgb(120, 120, 120) color: inherit {"dp":"/teams-integration","o":"http://localhost:3000/teams-integration","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765217015106}
-[00:01:17.365] Server  LOG      ✓ Compiled in 722ms
-[00:03:09.398] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/classes color: rgb(120, 120, 120) color: inherit {"dp":"/classes","o":"http://localhost:3000/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765217151475}
-[00:40:12.617] Server  LOG        Reload env: .env.local
-[00:40:27.591] Server  LOG        Reload env: .env.local
+[00:00:11.011] Server  LOG      ✓ Ready in 7.5s
+[00:00:15.109] Server  LOG      ○ Compiling /classes ...
+[00:00:49.643] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:51.555] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:51.555] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/classes","route":"/classes"}
+[00:00:51.555] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/classes color: rgb(120, 120, 120) color: inherit {"dp":"/classes","o":"http://localhost:3000/classes","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1765308229576}
+[00:14:41.515] Server  LOG      ✓ Compiled in 2.2s
